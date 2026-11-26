@@ -5,7 +5,7 @@ MCA student at Bharati Vidyapeeth's Institute of Computer Applications and Manag
 ## What I work with
 
 - **Languages:** Python, Java, JavaScript, SQL, HTML/CSS
-- **Backend and data:** Flask, Node.js, MySQL, PostgreSQL
+- **Backend and data:** Flask, Node.js, MySQL
 - **ML and AI:** scikit-learn, XGBoost, Gemini API
 - **Tools:** Git, GitHub, pytest
 
